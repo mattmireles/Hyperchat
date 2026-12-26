@@ -1,13 +1,12 @@
 {
-  "originHash" : "391dd43815cda394875a92c7c179435d6f21db9e04642069341be07147aeb246",
   "pins" : [
     {
       "identity" : "amplitude-swift",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/amplitude/Amplitude-Swift",
       "state" : {
-        "revision" : "a065ef291bce79ba2812028d2826f033d47cd599",
-        "version" : "1.13.8"
+        "revision" : "194d34638a97646ab68c1ae54aa227173ae27ad0",
+        "version" : "1.20.5"
       }
     },
     {
@@ -15,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/amplitude/AmplitudeCore-Swift.git",
       "state" : {
-        "revision" : "13fd0eb0aa080816ffa409669758b2e8787322b2",
-        "version" : "1.1.0"
+        "revision" : "9df22a52d5416378a8f83529e9e707de9f4b5f96",
+        "version" : "1.6.4"
       }
     },
     {
@@ -24,8 +23,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/amplitude/analytics-connector-ios.git",
       "state" : {
-        "revision" : "4adbfe85486e6dcdcdca5fa9362097ffe5ec712b",
-        "version" : "1.3.1"
+        "revision" : "6d1a5b9666192861342b70ea0b2274180a5e1d4f",
+        "version" : "1.3.3"
       }
     },
     {
@@ -33,10 +32,10 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sparkle-project/Sparkle",
       "state" : {
-        "revision" : "df074165274afaa39539c05d57b0832620775b11",
-        "version" : "2.7.1"
+        "revision" : "7653e0fd5fedeac1951de8059ca891396f8b808c",
+        "version" : "2.11.1"
       }
     }
   ],
-  "version" : 3
+  "version" : 2
 }
